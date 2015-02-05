@@ -1,0 +1,1 @@
+This project is intended to provide R extensions for the Open Data Kit / FormHub platform to make it easier for me and more artsy types to create surveys, collect data and run numbers.  Most of what I'm doing has already been done better, and I borrow what I can from the forerunners, but some stuff is just easier to do yourself.
